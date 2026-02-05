@@ -1,0 +1,347 @@
+/* ====================================
+   style.css - Estilos gerais do portal (Sprint 3: FINAL - Cores e Efeitos Corrigidos)
+   ==================================== */
+
+/* ------------ Reset básico ------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* --- Efeitos: Transições Globais (para suavizar) --- */
+a,
+button,
+input[type="submit"],
+.card,
+article {
+    transition: all 0.3s ease;
+}
+
+
+/* ------------ Cabeçalho (Header) ------------ */
+header {
+    /* Gradiente (Efeito Avançado: Gradientes) */
+    background: linear-gradient(to right, #1a1a1a, #444444);
+    color: #fff; /* CORRIGIDO: Cor do texto principal do header (incluindo H1) agora é BRANCA */
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* --- Estilos para a Área da Logo --- */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* --- Estilos para a Imagem da Logo --- */
+.logo-area img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    white-space: nowrap;
+}
+
+/* --- Navegação (Menu) --- */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #000000; /* CORRIGIDO: Cor dos links (Início, Notícia, Contato) agora é BRANCA */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Pseudo-classe: :hover (Menu e Botões) */
+nav a:hover,
+button:hover {
+    color: #1d64c4; /* Cor de destaque no hover (azul) */
+    opacity: 0.9;
+    /* Transform: translate (Efeito sutil de levantar) */
+    transform: translateY(-2px);
+}
+
+/* ------------ Layout da Página Inicial ------------ */
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+}
+
+/* Card Style (Efeitos Avançados: Border-radius, Box-shadow) */
+article {
+    background: white;
+    padding: 15px;
+    border-radius: 10px; /* Arredondamento */
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Profundidade */
+    overflow: hidden;
+}
+
+/* Pseudo-classe: :hover em Cards (Efeitos Avançados: Transform: scale) */
+article:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Profundidade maior no hover */
+    transform: scale(1.01); /* Efeito sutil de "crescer" */
+}
+
+article h3 {
+    margin: 10px 0;
+}
+
+article a {
+    text-decoration: none;
+    color: #1d64c4;
+    font-weight: bold;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+/* Pseudo-classes: :nth-child e :first-child (Exemplo: Estilo especial para o 1º item ou a cada 3 itens) */
+section article:first-child {
+    border-left: 5px solid #1d64c4;
+    padding-left: 20px;
+}
+
+section article:nth-child(3n) {
+    background-color: #f0f8ff; /* Fundo diferente a cada 3 artigos */
+}
+
+/* ------------ Aside ------------ */
+aside {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    height: fit-content;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ------------ Página de Notícia ------------ */
+article img {
+    margin-bottom: 15px;
+}
+
+/* ------------ Formulário ------------ */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Pseudo-classe: :focus (Efeito Avançado em Formulários) */
+input:focus,
+textarea:focus {
+    border-color: #007bff; /* Mudar a cor da borda ao focar */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Adiciona um brilho sutil */
+    outline: none;
+}
+
+button {
+    background-color: #1d64c4;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ------------ Rodapé Geral ------------ */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+/* ====================================
+   FOOTER ESTILIZADO (CNN STYLE)
+   ==================================== */
+
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 50px 20px;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer-column h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin: 6px 0;
+}
+
+.footer-column a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-column a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-logo {
+    width: 110px;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    font-size: 20px;
+    margin-right: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #d30000;
+}
+
+.live {
+    font-weight: bold;
+    color: #ff5858;
+    margin: 10px 0;
+}
+
+
+/* ====================================
+   RESPONSIVIDADE (Menu Responsivo Básico)
+   ==================================== */
+
+/* ------ Telas médias (tablets) ------ */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr; /* Empilha Main e Aside */
+    }
+
+    /* Footer */
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ------ Telas pequenas (celulares) ------ */
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    /* Menu Responsivo: Mudar de horizontal para vertical */
+    header {
+        flex-direction: column; /* Empilha logo/área e nav */
+        text-align: center;
+    }
+
+    nav {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav ul {
+        flex-direction: column; /* Links do menu empilhados */
+        gap: 15px;
+        padding: 10px 0;
+        align-items: center; /* Centraliza os links */
+    }
+
+    header h1 {
+        text-align: center;
+        font-size: 24px;
+    }
+
+    article,
+    aside,
+    form {
+        padding: 15px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    /* Footer */
+    .footer-container {
+        grid-template-columns: 1fr; /* Muda para uma coluna */
+    }
+}
+
+
+/* --- Efeito Avançado: Animation (Exemplo de Loading Spinner) --- */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-top: 4px solid #1d64c4; /* Cor do spinner */
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto; /* Centraliza na página */
+}
